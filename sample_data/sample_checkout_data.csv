@@ -1,0 +1,11 @@
+Order_ID,Customer_ID,Product_Name,Category,Quantity,Price_Per_Unit,Discount_%,Payment_Method,Order_Status,Order_Date,Delivery_Date
+ORD0001,CUST544,Scented Candle,Home Decor,1,499,20,Cash on Delivery,Completed,2025-10-10,2025-10-16
+ORD0002,CUST177,Mobile Cover,Accessories,1,299,15,Cash on Delivery,Pending,2025-10-08,2025-10-10
+ORD0003,CUST635,Bluetooth Headphones,Electronics,1,1499,15,Net Banking,Pending,2025-10-09,2025-10-12
+ORD0004,CUST789,Bluetooth Headphones,Electronics,2,1499,10,Credit Card,Completed,2025-10-20,2025-10-23
+ORD0005,CUST438,Cookware Set,Home & Kitchen,3,1899,0,UPI,Pending,2025-10-09,2025-10-13
+ORD0006,CUST880,Cookware Set,Home & Kitchen,2,1899,10,Net Banking,Pending,2025-10-03,2025-10-06
+ORD0007,CUST336,Smart Watch,Electronics,1,3299,10,Cash on Delivery,Pending,2025-10-13,2025-10-16
+ORD0008,CUST571,Cookware Set,Home & Kitchen,2,1899,5,Cash on Delivery,Cancelled,2025-10-08,2025-10-14
+ORD0009,CUST610,Desk Lamp,Home Decor,2,999,15,UPI,Pending,2025-10-10,2025-10-14
+ORD0010,CUST144,Yoga Mat,Fitness,3,699,10,UPI,Completed,2025-10-11,2025-10-13
